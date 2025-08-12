@@ -9,13 +9,13 @@ async function callMLService(base64Image, filename = 'image.png') {
   const formData = new FormData();
   formData.append('file', imageBuffer, filename);
 
-  const response = await axios.post('http://localhost:8020/predict-height/', formData, {
+  const response = await axios.post('http://localhost:8030/predict-height/', formData, {
     headers: {
       ...formData.getHeaders(),
     },
   });
 
-  return response.data; // { predicted_height_cm, annotated_image_base64 }
+  return response.data;
 }
 
 

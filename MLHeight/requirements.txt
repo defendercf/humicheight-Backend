@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ultralytics
+mediapipe
+tensorflow
+scikit-learn
+joblib
+opencv-python-headless
+numpy
